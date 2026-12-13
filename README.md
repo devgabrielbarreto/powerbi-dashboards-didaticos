@@ -41,7 +41,7 @@ Painel construído em workshop de 2 horas para responder perguntas sobre headcou
 ### 🟣 02 — Dashboard de Vendas (Curso Avançado)
 Painel da aula 10 do curso de Power BI, reunindo ETL de uma base com erros propositais, relacionamento entre tabelas e página de tooltip dinâmico por produto.
 
-<img src="./02-curso-vendas-avancado/imagens/dashboard-vendas-tooltip.gif" alt="Demonstração do Dashboard de Vendas e Tooltip Personalizado" width="100%" />
+[![Dashboard de Vendas](./02-curso-vendas-avancado/imagens/dashboard-vendas-tooltip.gif)](./02-curso-vendas-avancado)
 
 👉 **[Ver documentação completa, tratamento no Power Query e arquivos do projeto](./02-curso-vendas-avancado)**
 
